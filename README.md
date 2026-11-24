@@ -35,7 +35,7 @@ supply pins of the `PQ_bus` symbol are power outputs and no `PWR_FLAG` is needed
 - `payoad_board.kicad_sch` — schematic
 - `payoad_board.kicad_pcb` — PCB layout
 - `payoad_board.kicad_pro` — KiCad project settings
-- `pq.kicad_sym` — project symbol library (`MCU_1`, `PQ_bus`)
+- `pq.kicad_sym` — project symbol library (`LabiSpace_MCU_board_127`, `PQ_bus`)
 - `pq.pretty/` — project footprint library
 - `3dmodels/` — 3D models used by the footprints
 - `sym-lib-table`, `fp-lib-table` — project library tables (paths relative to `${KIPRJMOD}`)
