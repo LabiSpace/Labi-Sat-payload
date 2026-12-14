@@ -425,7 +425,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.onsemi.com/download/data-sheet/pdf/fxmar2102-d.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -436,7 +436,7 @@
 				)
 			)
 		)
-		(property "Description" "onsemi FXMAR2102 2-bit bidirectional level translator for open-drain buses (I2C), UMLP-8"
+		(property "Description" "onsemi FXMAR2102 2-bit bidirectional level translator for open-drain buses (I2C), UMLP-8; OE is referenced to VCCA (tie it to VCCA if it is not driven)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1330,7 +1330,7 @@
 				)
 			)
 		)
-		(property "Description" "MEMSIC MMC5983MA 3-axis magnetometer, I2C or SPI; CAP needs an external capacitor (see the data sheet)"
+		(property "Description" "MEMSIC MMC5983MA 3-axis magnetometer, I2C or SPI; connect a 10 uF capacitor from CAP to GND (SET/RESET); for I2C tie ~{CS} to VDDIO"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1711,7 +1711,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.nxp.com/docs/en/data-sheet/PCA9546A.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2679,7 +2679,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.vishay.com/docs/80007/veml6031x00.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2690,7 +2690,7 @@
 				)
 			)
 		)
-		(property "Description" "Vishay VEML6031X00 ambient light sensor, I2C"
+		(property "Description" "Vishay VEML6031X00 ambient light sensor, I2C; INT is an open-drain output"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
