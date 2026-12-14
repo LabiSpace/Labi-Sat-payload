@@ -1,0 +1,112 @@
+(footprint "SolderJumper-2_P0.7mm_Open_RoundedPad0.6x0.5mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Small SMD solder jumper, 2 rounded pads 0.6 x 0.5 mm, open")
+	(tags "solder jumper open")
+	(property "Reference" "REF**"
+		(at 0 -0.7 0)
+		(layer "F.SilkS")
+		(uuid "43683db5-9643-4cc5-b6bc-253489ead402")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "SolderJumper-2_P0.7mm_Open_RoundedPad0.6x0.5mm"
+		(at 0.2 0.7 0)
+		(layer "F.Fab")
+		(uuid "cf68d280-b087-43db-a59b-61a10855d920")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.075)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ef3c3dce-ad6c-4950-aa9b-ebf62a2457d8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bb9d372e-436c-4cae-bba7-dc7579116304")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(zone_connect 1)
+	(attr smd exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.15 -0.3)
+		(end 0.15 0.3)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "bcb9002a-74d4-4e95-9cce-ce464c842250")
+	)
+	(fp_rect
+		(start -0.75 -0.4)
+		(end 0.75 0.4)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "df710fbf-0210-428d-b4cf-9bab38ee03b3")
+	)
+	(pad "1" smd roundrect
+		(at -0.35 0 90)
+		(size 0.6 0.5)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(zone_connect 2)
+		(uuid "84af4064-165c-4a35-9908-b288226312d5")
+	)
+	(pad "1" smd rect
+		(at -0.2 0 90)
+		(size 0.6 0.2)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 2)
+		(uuid "1cecd338-4842-4e3b-b50b-9f023bda1313")
+	)
+	(pad "2" smd rect
+		(at 0.2 0 90)
+		(size 0.6 0.2)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 2)
+		(uuid "fe504091-e4f2-417b-aad5-938729eb24bd")
+	)
+	(pad "2" smd roundrect
+		(at 0.35 0 90)
+		(size 0.6 0.5)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(zone_connect 2)
+		(uuid "077c0836-078b-4cf0-85e3-7ee2b7f6e186")
+	)
+	(embedded_fonts no)
+)

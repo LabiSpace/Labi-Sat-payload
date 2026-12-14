@@ -1,4 +1,4 @@
 (fp_lib_table
 	(version 7)
-	(lib (name "pq") (type "KiCad") (uri "${KIPRJMOD}/pq.pretty") (options "") (descr ""))
+	(lib (name "LabiSat") (type "KiCad") (uri "${KIPRJMOD}/library/LabiSat.pretty") (options "") (descr "LabiSat payload library"))
 )

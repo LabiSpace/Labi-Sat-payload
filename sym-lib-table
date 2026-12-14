@@ -1,4 +1,4 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "pq") (type "KiCad") (uri "${KIPRJMOD}/pq.kicad_sym") (options "") (descr ""))
+	(lib (name "LabiSat") (type "KiCad") (uri "${KIPRJMOD}/library/LabiSat.kicad_sym") (options "") (descr "LabiSat payload library"))
 )

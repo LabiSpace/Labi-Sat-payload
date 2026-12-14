@@ -13,7 +13,7 @@ schematic includes two RP2040 MCU boards and the `PQ_bus` interface.
 
 ## PQ_bus pinout
 
-2×8, 2.54 mm card-edge connector (`pq:PinHeader_2x8_2.54_PCB_edge`).
+2×8, 2.54 mm card-edge connector (`LabiSat:PQ_bus_PinHeader_2x08_P2.54mm_PCB_edge`).
 
 | Pin | Signal              | Pin | Signal              |
 |-----|---------------------|-----|---------------------|
@@ -35,10 +35,15 @@ supply pins of the `PQ_bus` symbol are power outputs and no `PWR_FLAG` is needed
 - `payoad_board.kicad_sch` — schematic
 - `payoad_board.kicad_pcb` — PCB layout
 - `payoad_board.kicad_pro` — KiCad project settings
-- `pq.kicad_sym` — project symbol library (`LabiSpace_MCU_board_127`, `PQ_bus`)
-- `pq.pretty/` — project footprint library
-- `3dmodels/` — 3D models used by the footprints
+- `library/` — the LabiSat KiCad library: symbols, footprints and 3D models for LabiSat payload
+  boards (MCU board, `PQ_bus` connector, sensors, logos); see [library/README.md](library/README.md)
 - `sym-lib-table`, `fp-lib-table` — project library tables (paths relative to `${KIPRJMOD}`)
 
 Open `payoad_board.kicad_pro` in KiCad to view the project. All libraries and 3D models
 are part of the repository, so no extra library setup is needed.
+
+## Licence
+
+The design is licensed under the CERN Open Hardware Licence Version 2 - Permissive (see
+[LICENSE](LICENSE)). The library in `library/` has its own licence: CC BY-SA 4.0 with the KiCad
+library exception, see [library/LICENSE.md](library/LICENSE.md).

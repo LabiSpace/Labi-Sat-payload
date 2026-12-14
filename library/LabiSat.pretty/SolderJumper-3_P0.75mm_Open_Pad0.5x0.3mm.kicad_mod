@@ -1,0 +1,255 @@
+(footprint "SolderJumper-3_P0.75mm_Open_Pad0.5x0.3mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Small SMD solder jumper, 3 pads, 0.75 mm pitch, open; the middle pad is the common one")
+	(tags "solder jumper open 3 pad SPDT")
+	(property "Reference" "REF**"
+		(at 0.3556 -1.3462 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c8340ee2-e1ad-4007-b94a-9e1ce79e7237")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "SolderJumper-3_P0.75mm_Open_Pad0.5x0.3mm"
+		(at 0 2.9464 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b1195a62-2e04-43fc-9612-8515edc9ab35")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "26a66db4-52a0-40b1-9224-e5f00ee9d0d4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Solder Jumper, 2-pole, open"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9ba6bbe6-25da-4da1-8545-08d308fe50ee")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetfile "Ym.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.6925 0.15)
+		(end -0.6925 -0.15)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "97a7039b-46f2-4c3a-86f2-43bc7e62acdf")
+	)
+	(fp_line
+		(start -0.3425 -0.5)
+		(end 1.13 -0.5)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "50aa4a5a-23d7-40db-b094-d3879c6b6a57")
+	)
+	(fp_line
+		(start 1.13 0.5)
+		(end -0.3425 0.5)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0cd54e6a-66e3-4f00-abb0-08f34d467ee0")
+	)
+	(fp_line
+		(start 1.48 -0.15)
+		(end 1.48 0.15)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fdee6c0c-5ce6-4500-b0b9-2dfd6837450c")
+	)
+	(fp_arc
+		(start -0.6925 -0.15)
+		(mid -0.589987 -0.397487)
+		(end -0.3425 -0.5)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "53cf54a9-3f6b-46c1-ab00-7ba64f39c913")
+	)
+	(fp_arc
+		(start -0.3425 0.5)
+		(mid -0.589987 0.397487)
+		(end -0.6925 0.15)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "efbc1040-825d-4ab8-8c29-cfdd764a59df")
+	)
+	(fp_arc
+		(start 1.13 -0.5)
+		(mid 1.377487 -0.397487)
+		(end 1.48 -0.15)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0885e654-d62a-4cab-bda5-184de17357fa")
+	)
+	(fp_arc
+		(start 1.48 0.15)
+		(mid 1.377487 0.397487)
+		(end 1.13 0.5)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "abd03774-0317-4045-9a59-3118099d9c00")
+	)
+	(fp_line
+		(start -0.8175 -0.625)
+		(end -0.8175 0.625)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4d0088e4-1968-4e6c-9c85-598cedd81cef")
+	)
+	(fp_line
+		(start -0.8175 -0.625)
+		(end 1.577487 -0.625)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "edfddce0-035e-4088-8b1c-91a7026f8ae3")
+	)
+	(fp_line
+		(start 1.577487 0.625)
+		(end -0.8175 0.625)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1780abac-e809-4f26-bc1b-9dce61e9b145")
+	)
+	(fp_line
+		(start 1.577487 0.625)
+		(end 1.577487 -0.625)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "71b03dec-c5a8-4ca3-a95c-b34e9aff9c25")
+	)
+	(pad "1" smd custom
+		(at -0.35 0)
+		(size 0.5 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 0.15)
+				(end 0.25 0.15)
+				(width 0)
+				(fill yes)
+			)
+			(gr_circle
+				(center 0 -0.15)
+				(end 0.25 -0.15)
+				(width 0)
+				(fill yes)
+			)
+			(gr_poly
+				(pts
+					(xy 0.25 0.4) (xy 0 0.4) (xy 0 -0.4) (xy 0.25 -0.4)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "51bcfff8-7f45-494b-a1cf-38b216d31355")
+	)
+	(pad "2" smd rect
+		(at 0.4 0)
+		(size 0.5 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "753664da-0f1c-4841-8276-344e5f9850fa")
+	)
+	(pad "3" smd custom
+		(at 1.15 0 180)
+		(size 0.5 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 0.15)
+				(end 0.25 0.15)
+				(width 0)
+				(fill yes)
+			)
+			(gr_circle
+				(center 0 -0.15)
+				(end 0.25 -0.15)
+				(width 0)
+				(fill yes)
+			)
+			(gr_poly
+				(pts
+					(xy 0.25 0.4) (xy 0 0.4) (xy 0 -0.4) (xy 0.25 -0.4)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "78385c52-26d5-405e-b973-7edc003c869e")
+	)
+	(embedded_fonts no)
+)
